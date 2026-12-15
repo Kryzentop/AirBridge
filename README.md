@@ -1,6 +1,10 @@
 <div align="center">
   <img src="./assets/banner.png" alt="AirBridge banner" width="100%" />
 </div>
+<div align="center">
+  <a href="https://github.com/Kryzentop/AirBridge/releases/latest"><img src="https://img.shields.io/badge/Download-v1.0.0%20(macOS%20Apple%20Silicon)-238636?style=for-the-badge&logo=apple&logoColor=white" alt="Download AirBridge v1.0.0" /></a>
+</div>
+
 
 # AirBridge
 
