@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="./assets/banner.png" alt="AirBridge banner" width="100%" />
+</div>
+
 # AirBridge
 
 **Universal local-network AirDrop alternative for macOS.**  
