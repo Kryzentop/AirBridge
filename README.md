@@ -5,6 +5,13 @@
   <a href="https://github.com/Kryzentop/AirBridge/releases/latest"><img src="https://img.shields.io/badge/Download-v1.0.0%20(macOS%20Apple%20Silicon)-238636?style=for-the-badge&logo=apple&logoColor=white" alt="Download AirBridge v1.0.0" /></a>
 </div>
 
+### Install via Homebrew
+
+```bash
+brew tap Kryzentop/tap
+brew install --cask --no-quarantine airbridge
+```
+
 
 # AirBridge
 
