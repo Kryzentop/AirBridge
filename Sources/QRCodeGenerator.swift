@@ -3,8 +3,6 @@ import CoreImage
 import Foundation
 
 enum QRCodeGenerator {
-    private static let ciContext = CIContext(options: [.useSoftwareRenderer: false])
-
     /// Generates a crisp, Retina-ready QR code `NSImage` with a quiet zone for reliable scanning.
     static func generate(from string: String, pointSize: CGFloat = 180, scaleFactor: CGFloat = 2.0) -> NSImage? {
         guard let data = string.data(using: .utf8),
@@ -31,6 +29,7 @@ enum QRCodeGenerator {
         let scaledQRWidth = extent.width * modulePixels
         let canvasPixels = Int((scaledQRWidth + quietZoneModules * 2 * modulePixels).rounded())
 
+        let ciContext = CIContext(options: [.useSoftwareRenderer: false])
         guard let baseCGImage = ciContext.createCGImage(outputImage, from: extent) else {
             return nil
         }
